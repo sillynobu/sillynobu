@@ -7,7 +7,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=ffffff&center=true&vCenter=true&width=435&lines=hi%2C+i'm+nobu+%3Ew%3C%2C+software+developer;)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=ffffff&center=true&vCenter=true&width=435&lines=+hi,+i'm+nobu+%3Ew%3C%2C;software+developer;)](https://git.io/typing-svg)
 
 <p><b>hi, i'm nobu >w<,software developer</b></p>
 
