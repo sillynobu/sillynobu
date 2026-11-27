@@ -3,13 +3,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=header" width="100%"/>
 
 <!-- ضع رابط الصورة بتاعتك هنا -->
-<img src="https://avatars.githubusercontent.com/sillynobu" width="200" height="200" style="border-radius:50%; border: 3px solid #7F77DD;" />
+<img src="https://avatars.githubusercontent.com/sillynobu" width="700" height="200" style="border-radius:50%; border: 3px solid #7F77DD;" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=ffffff&center=true&vCenter=true&width=435&lines=+hi,+i'm+nobu+%3Ew%3C%2C;software+developer;)](https://git.io/typing-svg)
-
-<p><b>hi, i'm nobu >w<,software developer</b></p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=ffffff&center=true&vCenter=true&width=435&lines=+hi,+i'm+nobu+%3Ew%3C;software+developer;)](https://git.io/typing-svg)
 
 </div>
 
