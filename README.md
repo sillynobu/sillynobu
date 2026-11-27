@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=header" width="100%"/>
 
 <!-- ضع رابط الصورة بتاعتك هنا -->
-<img src="https://avatars.githubusercontent.com/imnobubtw" width="500" height="200" style="border-radius:50%; border: 3px solid #7F77DD;" />
+<img src="https://avatars.githubusercontent.com/sillynobu" width="200" height="200" style="border-radius:50%; border: 3px solid #7F77DD;" />
 
 <br/>
 
