@@ -15,23 +15,6 @@
 
 ---
 
-### about
-
-```
-[01] i don't fix bugs. i debate with them.
-[02] my commit message is gooning .
-[03] im in realtion ship with "claude".
-[04] i've been "almost done" for 69 months T-T.
-[05] sleep() is a function i rarely call.
-[06] building something i can't talk about yet :3
-[07] "imnobubtw"  in all platforms
-[08] open to collabs on weird stuff
-[09] clean code, messy life :\
-```
-<br/>
-
----
-
 ### stack
 
 <p align="center">
@@ -57,8 +40,10 @@
 
 <br/>
 
+--- 
 
-**`sys-stats`**
+
+### sys-stats
 
 ```
 caffiene_consumed  ██████████████  [CRITICAL]
