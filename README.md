@@ -18,4 +18,4 @@
 
 <h3 align="center">My Leetcode status :p</h3> 
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/sillynobu?theme=catppuccinMocha&font=JetBrains%20Mono?border=0&radius=20?animation=true?align="center"))
+![LeetCode Stats](https://leetcard.jacoblin.cool/sillynobu?theme=catppuccinMocha&font=JetBrains%20Mono?border=0&radius=20?animation=true?align="center")
