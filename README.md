@@ -16,6 +16,8 @@
 
 ---
 
-<h3 align="center">My Leetcode status :p</h3> 
+<h3 align="center">My LeetCode Status :p</h3>
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/sillynobu?theme=catppuccinMocha&font=JetBrains%20Mono?border=0&radius=20?animation=true?align="center")
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/sillynobu?theme=catppuccinMocha&font=JetBrains%20Mono&border=0&radius=20" />
+</p>
