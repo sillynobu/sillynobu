@@ -19,5 +19,5 @@
 <h3 align="center">My LeetCode Status :p</h3>
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/sillynobu?theme=catppuccinMocha&font=JetBrains%20Mono&border=0&radius=20" />
+  <img src="https://leetcard.jacoblin.cool/sillynobu?theme=dark&font=JetBrains%20Mono&border=0&radius=15" />
 </p>
