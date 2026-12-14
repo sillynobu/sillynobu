@@ -2,13 +2,9 @@
 
 ###
 
-<!-- <img src="https://ibb.co/v6nx0y6V" width="300" height="300" style="border-radius:550px; border: 3px solid #7F77DD; margin-bottom:200px;" /> -->
+<p align="left">DevOps engineer , software dev & CS50/JS grinder<br>*powered by way too much caffiene !*<br>
 
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=ffffff&center=true&vCenter=true&width=435&lines=+hi,+i'm+nobu+%3Ew%3C;software+developer;)](https://git.io/typing-svg)
-
-</div>
+###
 
 ---
 
