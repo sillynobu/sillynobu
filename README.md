@@ -8,7 +8,7 @@
 
 ---
 
-### My legendary stack 
+<h3 align="center">My legendary stack</h3> 
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,discordjs,python,bootstrap,figma,git,linux&theme=dark" />
@@ -16,6 +16,6 @@
 
 ---
 
-### My Leetcode status :p
+<h3 align="center">My Leetcode status :p</h3> 
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/sillynobu?theme=catppuccinMocha&font=JetBrains%20Mono?border=0&radius=20?animation=true))
