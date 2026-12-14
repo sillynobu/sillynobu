@@ -12,7 +12,7 @@
 
 ---
 
-### stack
+### My legendary stack 
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,discordjs,python,bootstrap,figma,git,linux&theme=dark" />
@@ -20,6 +20,6 @@
 
 ---
 
-### Leetcode
+### My Leetcode status :p
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/sillynobu?theme=catppuccinMocha&font=JetBrains%20Mono?border=0&radius=20?animation=true))
