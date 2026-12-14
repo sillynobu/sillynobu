@@ -2,7 +2,7 @@
 
 ###
 
-<img src="https://ibb.co/v6nx0y6V" width="300" height="300" style="border-radius:550px; border: 3px solid #7F77DD; margin-bottom:200px;" />
+<!-- <img src="https://ibb.co/v6nx0y6V" width="300" height="300" style="border-radius:550px; border: 3px solid #7F77DD; margin-bottom:200px;" /> -->
 
 <br/>
 
