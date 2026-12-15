@@ -6,7 +6,7 @@
 <p align="left">DevOps engineer , software dev & CS50/JS grinder<br>*powered by way too much caffiene !*<br>
 
 
-<h3 align="left">My legendary stack</h3> 
+<p align="left">My legendary stack :</p> 
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,discordjs,python,bootstrap,figma,git,linux&theme=dark" />
