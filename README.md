@@ -1,12 +1,9 @@
 <h1 align="left">Hey there, I'm Nobu !</h1>
 
-<img align="right" height="130" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnJ5djV5MmVraW5haGRzcmZhOHJtNnlyNHA4YngyNWVuOGl2bXdubyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LHZyixOnHwDDy/giphy.gif"  />
-
-
 <p align="left">DevOps engineer , software dev & CS50/JS grinder<br>*powered by way too much caffiene !*<br>
 
 
-<p align="left">My legendary stack :</p> 
+<h3 align="left">My legendary stack :</h3> 
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,discordjs,python,bootstrap,figma,git,linux&theme=dark" />
