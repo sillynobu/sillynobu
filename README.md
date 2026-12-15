@@ -6,7 +6,7 @@
 <h3 align="left">My legendary stack :</h3> 
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,discordjs,python,bootstrap,figma,git,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,discordjs,python,bootstrap,figma,git,linux,docker,vscode&theme=dark" />
 </p>
 
 
