@@ -10,7 +10,7 @@
   
 
 
----
+
 
 <h3 align="left">My legendary stack</h3> 
 
@@ -18,7 +18,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,discordjs,python,bootstrap,figma,git,linux&theme=dark" />
 </p>
 
----
 
 <h3 align="left">My LeetCode Status :p</h3>
 
