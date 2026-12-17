@@ -64,7 +64,6 @@ $ cat interests.txt
 ## 02. Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,react,vue,flutter&perline=3" />
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,react,nodejs,discordjs,docker,git,linux,figma,vscode,vim,neovim,npm,github,express,electron,arch,bash &theme=dark&perline=3" />
 </p>
 
