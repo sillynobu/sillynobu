@@ -39,10 +39,7 @@
 
 ---
 
-<table>
-<tr>
 
-<td valign="top">
 
 ## My legendary Stack
 
@@ -50,10 +47,7 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,react,nodejs,discordjs,docker,git,linux,figma,vscode,vim,neovim,npm,github,express,electron,arch,bash" />
 </p>
 
-</td>
 
-</tr>
-</table>
 
 ---
 
