@@ -25,7 +25,6 @@
 
 <div align="center">
 
-<img src="./assets/header-engraving.png" width="100%" alt="Nobu's workspace"/>
 
 # NOBU
 ### FIELD NOTES ///
@@ -35,7 +34,6 @@
 DevOps engineer , software dev & CS50/JS grinder  
 *powered by way too much caffiene !*
 
-<img src="./assets/red-seal.png" width="55" alt="Nobu seal"/>
 
 </div>
 
@@ -65,9 +63,7 @@ $ cat interests.txt
 
 ## 02. Tech Stack
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,react,nodejs,discordjs,docker,git,linux,figma,vscode&theme=light" />
-</p>
+
 
 </td>
 <td width="33%" valign="top">
@@ -122,9 +118,7 @@ An offline Quran application.
 ## 06. LeetCode
 
 <p align="center">
-<a href="https://leetcode.com/u/sillynobu/">
-<img src="https://leetcard.jacoblin.cool/sillynobu?theme=light&font=JetBrains%20Mono&border=0&radius=0" width="100%"/>
-</a>
+  <img src="https://leetcard.jacoblin.cool/sillynobu?theme=dark&font=JetBrains%20Mono&border=0&radius=15" />
 </p>
 
 </td>
