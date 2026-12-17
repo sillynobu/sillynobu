@@ -26,13 +26,14 @@
 <div align="center">
 
 
-# NOBU
-### FIELD NOTES ///
+# Hey there, I'm Nobu !
 
-**Hey there, I'm Nobu !**
+****
+<h4>
+  DevOps engineer , software dev & CS50/JS grinder  
+  *powered by way too much caffiene !*
+</h4>
 
-DevOps engineer , software dev & CS50/JS grinder  
-*powered by way too much caffiene !*
 
 
 </div>
