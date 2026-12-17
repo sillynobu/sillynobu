@@ -41,24 +41,7 @@
 
 <table>
 <tr>
-<td width="34%" valign="top">
 
-## 01. About Me
-
-A developer interested in software, systems, and figuring out how things work.
-
-```bash
-$ whoami
-Nobu
-
-$ cat interests.txt
-- Programming
-- Linux
-- Problem Solving
-- Open Source
-```
-
-</td>
 <td width="33%" valign="top">
 
 ## 02. Tech Stack
@@ -68,20 +51,7 @@ $ cat interests.txt
 </p>
 
 </td>
-<td width="33%" valign="top">
 
-## 03. Featured Projects
-
-**Eclipse Browser**  
-A modern browser built with Electron.
-
-**Site Warden**  
-A browser extension for a safer web.
-
-**Quran Electron**  
-An offline Quran application.
-
-</td>
 </tr>
 </table>
 
