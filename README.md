@@ -63,7 +63,9 @@ $ cat interests.txt
 
 ## 02. Tech Stack
 
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,react,nodejs,discordjs,docker,git,linux,figma,vscode&theme=dark" />
+</p>
 
 </td>
 <td width="33%" valign="top">
