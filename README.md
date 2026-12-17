@@ -3,10 +3,10 @@
 
 <h1> Hey there, I'm Nobu ! </h1>
 
-<h3 align="left">
+<h4 align="left">
   DevOps engineer , software dev & CS50/JS grinder  
   *powered by way too much caffiene !*
-</h3> 
+</h4> 
 
 
 
