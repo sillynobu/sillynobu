@@ -3,12 +3,12 @@
 
 <h1> Hey there, I'm Nobu ! </h1>
 
-<!-- <h4 align="left">
+<h3 align="left">
   DevOps engineer , software dev & CS50/JS grinder  
   *powered by way too much caffiene !*
-</h4> -->
+</h3> 
 
-<p align="left">DevOps engineer , software dev & CS50/JS grinder<br>*powered by way too much caffiene !*<br>
+
 
 </div>
 
