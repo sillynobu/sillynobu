@@ -26,9 +26,8 @@
 <div align="center">
 
 
-# Hey there, I'm Nobu !
+<h1> Hey there, I'm Nobu ! </h1>
 
-****
 <h4>
   DevOps engineer , software dev & CS50/JS grinder  
   *powered by way too much caffiene !*
@@ -65,7 +64,8 @@ $ cat interests.txt
 ## 02. Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,react,nodejs,discordjs,docker,git,linux,figma,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,react,vue,flutter&perline=3" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,react,nodejs,discordjs,docker,git,linux,figma,vscode,vim,neovim,npm,github,express,electron,arch,bash &theme=dark&perline=3" />
 </p>
 
 </td>
