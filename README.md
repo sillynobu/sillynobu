@@ -42,9 +42,9 @@
 <table>
 <tr>
 
-<td width="33%" valign="top">
+<td valign="top">
 
-## 02. Tech Stack
+## My legendary Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,react,nodejs,discordjs,docker,git,linux,figma,vscode,vim,neovim,npm,github,express,electron,arch,bash" />
