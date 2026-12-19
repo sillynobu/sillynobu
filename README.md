@@ -4,7 +4,7 @@
 <h1> Hey there, I'm Nobu ! </h1>
 
 <h3 align="center">
-  DevOps engineer , software dev & CS50/JS grinder  
+  DevOps engineer , software dev & CSS/JS grinder  
   *powered by way too much caffiene !*
 </h3> 
 
