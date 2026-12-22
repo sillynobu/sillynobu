@@ -1,6 +1,5 @@
 <div align="center">
 
-<h1> Hey there, I'm Nobu ! </h1>
 
 
 <h3 align="center">
