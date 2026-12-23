@@ -27,5 +27,5 @@
 <h3 align="left">LeetCode </h3>
 
 <p align="left">
-  <img src="https://leetcard.jacoblin.cool/sillynobu?theme=dark&font=JetBrains%20Mono&border=0&radius=15" />
+  <img src="https://leetcard.jacoblin.cool/sillynobu?theme=transparent&font=JetBrains%20Mono&border=0&radius=15" />
 </p>
