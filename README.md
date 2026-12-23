@@ -18,7 +18,7 @@
 ## Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,react,nodejs,discordjs,docker,git,linux,figma,github,express" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,react,express,nodejs,discordjs,docker,git,linux,figma,github" />
 </p>
 
 
