@@ -1,0 +1,41 @@
+// Two hand-tuned themes for the Field Notes cards.
+// Text colours pass WCAG AA on both the card background and the paper panel.
+
+export const themes = {
+  light: {
+    name: "light",
+    bg: "#F3EEE2",
+    panel: "#FBF7EE",
+    ink: "#1C1813",
+    soft: "#4D453A",
+    muted: "#6E6457",
+    line: "#D5CBBB",
+    grid: "#E8DFD0",
+    accent: "#BC421F",
+    accentFill: "#C64A25",
+    track: "#E7DECD",
+    heat: ["#E8DFD0", "#F3C4AC", "#EB9A72", "#D96A40", "#C64A25"],
+    easy: "#316B48",
+    medium: "#8E5A10",
+    hard: "#B83A25",
+    eclipse: "#1C1813",
+  },
+  dark: {
+    name: "dark",
+    bg: "#14120F",
+    panel: "#1C1A16",
+    ink: "#F1E9DB",
+    soft: "#C2B8A8",
+    muted: "#9E9485",
+    line: "#3A342B",
+    grid: "#1F1C17",
+    accent: "#FF7A50",
+    accentFill: "#FF7A50",
+    track: "#2A251F",
+    heat: ["#2A251F", "#553020", "#844428", "#C25B35", "#FF7A50"],
+    easy: "#72B98E",
+    medium: "#E0A14B",
+    hard: "#F07059",
+    eclipse: "#F1E9DB",
+  },
+};
