@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" alt="nobu — Field Notes. DevOps engineer and software dev in Alexandria, Egypt. Learning Python and building Eclipse, a Chromium / Electron browser in TypeScript." width="100%">
+  <img src="assets/hero-light.svg" alt="nobu — Field Notes. DevOps engineer · software dev in Alexandria, Egypt. Learning Python and building Eclipse, a Chromium / Electron browser in TypeScript." width="100%">
 </picture>
 
 </div>
