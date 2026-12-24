@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fetchGitHub, fetchLeetCode } from "./lib/data.mjs";
-import { renderGithubCard, renderHero, renderLeetCodeCard } from "./lib/cards.mjs";
+import { renderPoster } from "./lib/poster.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = path.join(root, "data");
@@ -104,9 +104,7 @@ async function main() {
 
   const outputs = new Map();
   for (const theme of ["light", "dark"]) {
-    outputs.set(path.join(assetsDir, `hero-${theme}.svg`), renderHero(profile, theme));
-    outputs.set(path.join(assetsDir, `github-status-${theme}.svg`), renderGithubCard(github, theme));
-    outputs.set(path.join(assetsDir, `leetcode-log-${theme}.svg`), renderLeetCodeCard(leetcode, theme));
+    outputs.set(path.join(assetsDir, `poster-${theme}.svg`), renderPoster(profile, stats, theme));
   }
 
   let written = 0;
@@ -121,7 +119,7 @@ async function main() {
     `[refresh] LeetCode: ${leetcode.solved.all} solved (${leetcode.solved.easy}/${leetcode.solved.medium}/${leetcode.solved.hard}) · ${leetcode.streak}-day streak`
   );
   console.log(
-    `[refresh] stats ${changed ? "updated" : "unchanged"} · ${written} card${written === 1 ? "" : "s"} rewritten`
+    `[refresh] stats ${changed ? "updated" : "unchanged"} · ${written} poster${written === 1 ? "" : "s"} rewritten`
   );
 }
 
